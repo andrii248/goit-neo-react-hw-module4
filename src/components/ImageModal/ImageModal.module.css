@@ -1,0 +1,38 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  position: relative;
+  max-width: 90vw;
+  max-height: 90vh;
+  outline: none;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-y: auto;
+}
+
+.modalImage {
+  max-height: 80vh;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.info {
+  margin-top: 1rem;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.4;
+}

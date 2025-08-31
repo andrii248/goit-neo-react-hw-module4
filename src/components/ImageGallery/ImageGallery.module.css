@@ -1,0 +1,32 @@
+.imageGallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px 12px 24px 12px;
+  background: #222;
+  max-width: 1200px;
+  margin: 28px auto 0 auto;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.galleryItem {
+  height: 260px;
+  flex: 0 1 calc(25% - 16px);
+
+  box-sizing: border-box;
+  border-radius: 8px;
+  background: #f0f0f0;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  justify-content: stretch;
+  align-items: stretch;
+}
+
+.galleryItem:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(63, 164, 255, 0.4);
+}
