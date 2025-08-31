@@ -1,4 +1,4 @@
-import { use, useState } from "react";
+import { useEffect, useState } from "react";
 import reactLogo from "./assets/react.svg";
 import viteLogo from "/vite.svg";
 import "./App.css";
@@ -6,11 +6,10 @@ import SearchBar from "./components/SearchBar/SearchBar";
 import toast, { Toaster } from "react-hot-toast";
 import fetchImages from "./services/api";
 import ImageGallery from "./components/ImageGallery/ImageGallery";
-import { useEffect } from "react";
 import Loader from "./components/Loader/Loader";
 import ErrorMessage from "./components/ErrorMessage/ErrorMessage";
-import LoadMoreBtn from "./components/LoadMoreBtn/LoadMoreBtn";
 import ImageModal from "./components/ImageModal/ImageModal";
+import LoadMoreBtn from "./components/LoadMoreBtn/LoadMoreBtn";
 
 function App() {
   const [images, setImages] = useState([]);
@@ -97,6 +96,7 @@ function App() {
       {!isEnd && !loading && images.length > 0 && (
         <LoadMoreBtn handleLoadMoreBtn={handleLoadMore} />
       )}
+
       <ImageModal
         isOpen={modalIsOpen}
         onRequestClose={closeModal}
